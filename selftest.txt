@@ -1,0 +1,4 @@
+PASS  pipeline + segmentation + assemble + result schema
+PASS  verify additions (m6A/dot-decimal/citation-order/plural/kcal)
+PASS  assembler guards (preserve-fail / contract-type)
+ALL SELF-TESTS PASSED
