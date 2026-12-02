@@ -1,0 +1,124 @@
+{
+  "_note": "完整输出范例（合成示意文本，非任何正式测评案例答案）。展示段落级双语、术语表、逐项核验证据、来源定位与不确定性的质量基线。",
+  "case_id": "example-synthetic-not-a-real-case",
+  "status": "success",
+  "summary": {
+    "total_paragraphs": 6,
+    "translated_paragraphs": 6,
+    "terminology_count": 8,
+    "verification_issues": 0,
+    "uncertainty_count": 0
+  },
+  "glossary": [
+    {"term_en": "N6-methyladenosine", "term_zh": "N6-甲基腺苷", "category": "物质/分子", "abbreviation": "m6A", "occurrences": 2, "first_seen": "A001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "methyltransferase", "term_zh": "甲基转移酶", "category": "蛋白/酶", "abbreviation": null, "occurrences": 1, "first_seen": "A001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "ischemic heart", "term_zh": "缺血心脏", "category": "组织/器官", "abbreviation": null, "occurrences": 1, "first_seen": "A001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "myocardial infarction", "term_zh": "心肌梗死", "category": "疾病/表型", "abbreviation": "MI", "occurrences": 1, "first_seen": "T001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "infarct size", "term_zh": "梗死面积", "category": "指标", "abbreviation": null, "occurrences": 1, "first_seen": "P001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "left ventricular ejection fraction", "term_zh": "左心室射血分数", "category": "指标", "abbreviation": "LVEF", "occurrences": 1, "first_seen": "P001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "apoptotic cardiomyocyte", "term_zh": "凋亡心肌细胞", "category": "细胞", "abbreviation": null, "occurrences": 1, "first_seen": "P001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "knockdown", "term_zh": "敲低", "category": "方法", "abbreviation": null, "occurrences": 1, "first_seen": "P001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"}
+  ],
+  "bilingual_paragraphs": [
+    {
+      "para_id": "T001", "section": "题名", "para_type": "title",
+      "original": "Targeted inhibition of METTL3 improves cardiac function after myocardial infarction in mice",
+      "translation": "靶向抑制 METTL3 改善小鼠心肌梗死后的心脏功能",
+      "word_count": 12, "char_count": 24,
+      "translation_notes": ["METTL3 为蛋白名，保留原文；myocardial infarction→心肌梗死（术语表）"],
+      "uncertainty": "低", "uncertainty_reason": "",
+      "back_refs": [], "terminology_used": [{"term_en": "myocardial infarction", "term_zh": "心肌梗死", "in_glossary": true}],
+      "source_locator": {"para_id": "T001", "page": 1, "column": "left", "section": "题名"}
+    },
+    {
+      "para_id": "A001", "section": "摘要", "para_type": "abstract",
+      "original": "RNA N6-methyladenosine (m6A) modification regulates cardiac homeostasis. Here we show that METTL3, the m6A methyltransferase, is upregulated in the ischemic heart.",
+      "translation": "RNA N6-甲基腺苷（m6A）修饰调控心脏稳态。本研究表明，m6A 甲基转移酶 METTL3 在缺血心脏中表达上调。",
+      "word_count": 25, "char_count": 52,
+      "translation_notes": ["N6-methyladenosine→N6-甲基腺苷（术语表）；m6A 缩写保留；METTL3 蛋白名保留"],
+      "uncertainty": "低", "uncertainty_reason": "",
+      "back_refs": [],
+      "terminology_used": [{"term_en": "N6-methyladenosine", "term_zh": "N6-甲基腺苷", "in_glossary": true}, {"term_en": "methyltransferase", "term_zh": "甲基转移酶", "in_glossary": true}, {"term_en": "ischemic heart", "term_zh": "缺血心脏", "in_glossary": true}],
+      "source_locator": {"para_id": "A001", "page": 1, "column": "left", "section": "摘要"}
+    },
+    {
+      "para_id": "P001", "section": "摘要", "para_type": "paragraph",
+      "original": "Cardiomyocyte-specific deletion of Mettl3 reduced infarct size by 32.4% (P < 0.01) and improved left ventricular ejection fraction from 38.2% to 52.7% at 28 days after surgery [12].",
+      "translation": "心肌细胞特异性敲除 Mettl3 使梗死面积减少 32.4%（P < 0.01），并将左心室射血分数在术后 28 天由 38.2% 提高到 52.7% [12]。",
+      "word_count": 29, "char_count": 61,
+      "translation_notes": ["infarct size→梗死面积；left ventricular ejection fraction→左心室射血分数；数值 32.4%/38.2%/52.7%、P 值与 [12] 原样保留"],
+      "uncertainty": "低", "uncertainty_reason": "",
+      "back_refs": [{"original": "[12]", "translated": "[12]", "type": "citation"}],
+      "terminology_used": [{"term_en": "infarct size", "term_zh": "梗死面积", "in_glossary": true}, {"term_en": "left ventricular ejection fraction", "term_zh": "左心室射血分数", "in_glossary": true}],
+      "source_locator": {"para_id": "P001", "page": 1, "column": "left", "section": "摘要"}
+    },
+    {
+      "para_id": "P002", "section": "摘要", "para_type": "paragraph",
+      "original": "The number of apoptotic cardiomyocytes decreased from 18.6 ± 2.1 to 9.3 ± 1.4 cells per field (Fig. 3).",
+      "translation": "凋亡心肌细胞数由每视野 18.6 ± 2.1 个减少到 9.3 ± 1.4 个（图 3）。",
+      "word_count": 18, "char_count": 34,
+      "translation_notes": ["apoptotic cardiomyocyte→凋亡心肌细胞；均数±标准差与单位原样保留；Fig. 3→图 3"],
+      "uncertainty": "低", "uncertainty_reason": "",
+      "back_refs": [{"original": "Fig. 3", "translated": "图 3", "type": "figure"}],
+      "terminology_used": [{"term_en": "apoptotic cardiomyocyte", "term_zh": "凋亡心肌细胞", "in_glossary": true}],
+      "source_locator": {"para_id": "P002", "page": 1, "column": "left", "section": "摘要"}
+    },
+    {
+      "para_id": "P003", "section": "摘要", "para_type": "paragraph",
+      "original": "These effects required the m6A reader YTHDF1, as its knockdown abolished cardioprotection (Eq. 1).",
+      "translation": "这些作用依赖 m6A 阅读蛋白 YTHDF1，敲低 YTHDF1 可消除心脏保护作用（式 1）。",
+      "word_count": 14, "char_count": 38,
+      "translation_notes": ["m6A 缩写保留；knockdown→敲低；Eq. 1→式 1；因果关系“依赖…消除”保持方向不变"],
+      "uncertainty": "低", "uncertainty_reason": "",
+      "back_refs": [{"original": "Eq. 1", "translated": "式 1", "type": "equation"}],
+      "terminology_used": [{"term_en": "knockdown", "term_zh": "敲低", "in_glossary": true}],
+      "source_locator": {"para_id": "P003", "page": 1, "column": "left", "section": "摘要"}
+    },
+    {
+      "para_id": "R001", "section": "参考文献", "para_type": "reference",
+      "original": "[12] Li, X. et al. METTL3 in cardiac injury. J. Mol. Cell. Cardiol. 150, 1-10 (2021).",
+      "translation": "[12] Li, X. et al. METTL3 in cardiac injury. J. Mol. Cell. Cardiol. 150, 1-10 (2021).",
+      "word_count": 16, "char_count": 73,
+      "translation_notes": ["参考文献保留原文"],
+      "uncertainty": "低", "uncertainty_reason": "",
+      "back_refs": [], "terminology_used": [],
+      "source_locator": {"para_id": "R001", "page": 1, "column": "right", "section": "参考文献"}
+    }
+  ],
+  "verification_report": {
+    "numbers_units": [
+      {"para_id": "P001", "status": "pass", "note": "32.4%、38.2%、52.7%、P < 0.01、28 days 全部保留且数量一致"},
+      {"para_id": "P002", "status": "pass", "note": "18.6 ± 2.1、9.3 ± 1.4、cells per field 保留"}
+    ],
+    "formulas_equations": [
+      {"para_id": "P003", "status": "pass", "note": "Eq. 1 → 式 1，编号保留"}
+    ],
+    "citations": [
+      {"para_id": "P001", "status": "pass", "note": "[12] 保留"}
+    ],
+    "figure_table_refs": [
+      {"para_id": "P002", "status": "pass", "note": "Fig. 3 → 图 3，编号保留"}
+    ],
+    "negation_conditions": [
+      {"para_id": "P003", "status": "pass", "note": "依赖/消除的因果方向保持一致"}
+    ],
+    "terminology_check": [
+      {"para_id": "A001", "status": "consistent", "note": "N6-methyladenosine 与 methyltransferase 均按术语表译名"},
+      {"para_id": "P001", "status": "consistent", "note": "infarct size、ejection fraction 与术语表一致"}
+    ],
+    "human_review_list": [],
+    "summary": {"total_checks": 9, "pass_count": 9, "warning_count": 0, "fail_count": 0, "overall_pass_rate": 1.0}
+  },
+  "terminology_consistency_check": {
+    "total_terms_checked": 8,
+    "consistent_terms": 8,
+    "inconsistent_terms": [],
+    "consistency_rate": 1.0
+  },
+  "sources": [
+    {"type": "pdf", "path": "example-synthetic.pdf", "locator": {"page_count": 1, "target_range": "摘要"}, "note": "backend=pdftotext; ocr=False"}
+  ],
+  "uncertainty": [],
+  "changes": [],
+  "error_log": []
+}
