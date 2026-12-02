@@ -1,0 +1,228 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "lit-translate result.json",
+  "type": "object",
+  "required": [
+    "case_id", "status", "summary", "glossary", "bilingual_paragraphs",
+    "verification_report", "terminology_consistency_check", "sources",
+    "uncertainty", "changes", "error_log"
+  ],
+  "properties": {
+    "case_id": { "type": "string" },
+    "status": { "type": "string", "enum": ["success", "partial", "failed"] },
+    "summary": {
+      "type": "object",
+      "required": ["total_paragraphs", "translated_paragraphs", "terminology_count", "verification_issues", "uncertainty_count"],
+      "properties": {
+        "total_paragraphs": { "type": "integer", "minimum": 0 },
+        "translated_paragraphs": { "type": "integer", "minimum": 0 },
+        "terminology_count": { "type": "integer", "minimum": 0 },
+        "verification_issues": { "type": "integer", "minimum": 0 },
+        "uncertainty_count": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "glossary": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["term_en", "term_zh", "category", "occurrences", "first_seen", "source"],
+        "properties": {
+          "term_en": { "type": "string" },
+          "term_zh": { "type": "string" },
+          "category": { "type": "string" },
+          "abbreviation": { "type": ["string", "null"] },
+          "occurrences": { "type": "integer", "minimum": 0 },
+          "first_seen": { "type": "string" },
+          "source": { "type": "string", "enum": ["auto_extract", "user_provided", "verified"] },
+          "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+          "translation_basis": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "bilingual_paragraphs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["para_id", "section", "para_type", "original", "translation", "word_count", "char_count", "translation_notes", "uncertainty", "uncertainty_reason", "back_refs", "terminology_used", "source_locator"],
+        "properties": {
+          "para_id": { "type": "string" },
+          "section": { "type": "string" },
+          "para_type": { "type": "string", "enum": ["title", "abstract", "keywords", "heading", "paragraph", "caption", "formula", "reference"] },
+          "original": { "type": "string" },
+          "translation": { "type": "string" },
+          "word_count": { "type": "integer", "minimum": 0 },
+          "char_count": { "type": "integer", "minimum": 0 },
+          "translation_notes": { "type": "array", "items": { "type": "string" } },
+          "uncertainty": { "type": "string", "enum": ["低", "中", "高"] },
+          "uncertainty_reason": { "type": "string" },
+          "back_refs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["original", "translated", "type"],
+              "properties": {
+                "original": { "type": "string" },
+                "translated": { "type": "string" },
+                "type": { "type": "string", "enum": ["citation", "figure", "table", "equation"] }
+              }
+            }
+          },
+          "terminology_used": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["term_en", "term_zh", "in_glossary"],
+              "properties": {
+                "term_en": { "type": "string" },
+                "term_zh": { "type": "string" },
+                "in_glossary": { "type": "boolean" }
+              }
+            }
+          },
+          "source_locator": {
+            "type": "object",
+            "properties": {
+              "para_id": { "type": "string" },
+              "page": { "type": ["integer", "null"] },
+              "column": { "type": ["string", "null"] },
+              "section": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "verification_report": {
+      "type": "object",
+      "required": ["numbers_units", "formulas_equations", "citations", "figure_table_refs", "negation_conditions", "terminology_check", "human_review_list", "summary"],
+      "properties": {
+        "numbers_units": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "para_id": { "type": "string" }, "original": { "type": "string" },
+              "translated": { "type": "string" },
+              "status": { "type": "string", "enum": ["pass", "warning", "fail"] },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "formulas_equations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "para_id": { "type": "string" }, "original_id": { "type": "string" },
+              "translated_id": { "type": "string" },
+              "status": { "type": "string", "enum": ["pass", "missing", "mismatch"] },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "para_id": { "type": "string" }, "original": { "type": "string" },
+              "translated": { "type": "string" },
+              "status": { "type": "string", "enum": ["pass", "missing", "wrong_number"] },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "figure_table_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "para_id": { "type": "string" }, "original": { "type": "string" },
+              "translated": { "type": "string" },
+              "type": { "type": "string", "enum": ["figure", "table"] },
+              "status": { "type": "string", "enum": ["pass", "missing", "wrong_number"] },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "negation_conditions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "para_id": { "type": "string" }, "original_snippet": { "type": "string" },
+              "translated_snippet": { "type": "string" },
+              "check_type": { "type": "string", "enum": ["negation", "qualifier"] },
+              "status": { "type": "string", "enum": ["pass", "negation_lost", "condition_missing", "wrong_direction", "needs_review"] },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "terminology_check": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "term_en": { "type": "string" }, "expected_zh": { "type": "string" },
+              "found_variants": { "type": "array", "items": { "type": "string" } },
+              "locations": { "type": "array", "items": { "type": "string" } },
+              "status": { "type": "string", "enum": ["consistent", "minor_variant", "inconsistent"] },
+              "note": { "type": "string" }
+            }
+          }
+        },
+        "human_review_list": { "type": "array", "items": { "type": "string" } },
+        "summary": {
+          "type": "object",
+          "properties": {
+            "total_checks": { "type": "integer", "minimum": 0 },
+            "pass_count": { "type": "integer", "minimum": 0 },
+            "warning_count": { "type": "integer", "minimum": 0 },
+            "fail_count": { "type": "integer", "minimum": 0 },
+            "overall_pass_rate": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+          }
+        }
+      }
+    },
+    "terminology_consistency_check": {
+      "type": "object",
+      "required": ["total_terms_checked", "consistent_terms", "inconsistent_terms", "consistency_rate"],
+      "properties": {
+        "total_terms_checked": { "type": "integer", "minimum": 0 },
+        "consistent_terms": { "type": "integer", "minimum": 0 },
+        "inconsistent_terms": { "type": "array" },
+        "consistency_rate": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "path"],
+        "properties": {
+          "type": { "type": "string" }, "path": { "type": "string" },
+          "locator": { "type": "object" }, "note": { "type": "string" }
+        }
+      }
+    },
+    "uncertainty": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "para_id": { "type": ["string", "null"] },
+          "item": { "type": "string" }, "note": { "type": "string" }
+        }
+      }
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": { "what": { "type": "string" }, "why": { "type": "string" } }
+      }
+    },
+    "error_log": { "type": "array", "items": { "type": "string" } },
+    "coverage": { "type": "object" }
+  }
+}
