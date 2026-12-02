@@ -1,0 +1,71 @@
+{
+  "_note": "本文件是输出形状模板与示意示例，不是任何正式案例的答案；把每段替换为实际原文/译文即可。",
+  "case_id": "example-not-a-real-case",
+  "status": "success",
+  "summary": {
+    "total_paragraphs": 2,
+    "translated_paragraphs": 2,
+    "terminology_count": 2,
+    "verification_issues": 0,
+    "uncertainty_count": 0
+  },
+  "glossary": [
+    {"term_en": "enthalpy", "term_zh": "焓", "category": "物理量/单位", "abbreviation": null, "occurrences": 1, "first_seen": "P001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"},
+    {"term_en": "metal ion", "term_zh": "金属离子", "category": "物质/材料", "abbreviation": null, "occurrences": 2, "first_seen": "P001", "source": "auto_extract", "confidence": "high", "translation_basis": "标准译法"}
+  ],
+  "bilingual_paragraphs": [
+    {
+      "para_id": "P001",
+      "section": "Introduction",
+      "para_type": "paragraph",
+      "original": "The enthalpy of binding was measured at 298 K [12].",
+      "translation": "结合焓在 298 K 下测定 [12]。",
+      "word_count": 10,
+      "char_count": 17,
+      "translation_notes": ["enthalpy→焓（术语表）；298 K 与 [12] 原样保留"],
+      "uncertainty": "低",
+      "uncertainty_reason": "",
+      "back_refs": [{"original": "[12]", "translated": "[12]", "type": "citation"}],
+      "terminology_used": [{"term_en": "enthalpy", "term_zh": "焓", "in_glossary": true}],
+      "source_locator": {"para_id": "P001", "page": 1, "column": "left", "section": "Introduction"}
+    },
+    {
+      "para_id": "P002",
+      "section": "Results",
+      "para_type": "paragraph",
+      "original": "The metal ion affinity of Na+ was -80.32 kcal mol-1, higher than that of K+.",
+      "translation": "Na+ 的金属离子亲和能为 -80.32 kcal mol-1，高于 K+。",
+      "word_count": 14,
+      "char_count": 31,
+      "translation_notes": ["metal ion→金属离子（术语表）；数值与单位原样保留"],
+      "uncertainty": "低",
+      "uncertainty_reason": "",
+      "back_refs": [],
+      "terminology_used": [{"term_en": "metal ion", "term_zh": "金属离子", "in_glossary": true}],
+      "source_locator": {"para_id": "P002", "page": 2, "column": "left", "section": "Results"}
+    }
+  ],
+  "verification_report": {
+    "numbers_units": [],
+    "formulas_equations": [],
+    "citations": [],
+    "figure_table_refs": [],
+    "negation_conditions": [],
+    "terminology_check": [],
+    "human_review_list": [],
+    "summary": {"total_checks": 0, "pass_count": 0, "warning_count": 0, "fail_count": 0, "overall_pass_rate": null}
+  },
+  "terminology_consistency_check": {
+    "total_terms_checked": 2,
+    "consistent_terms": 2,
+    "inconsistent_terms": [],
+    "consistency_rate": 1.0
+  },
+  "sources": [
+    {"type": "pdf", "path": "example-paper.pdf", "locator": {"page_count": 2, "target_range": "全文"}, "note": "backend=pdftotext; ocr=False"}
+  ],
+  "uncertainty": [],
+  "changes": [],
+  "error_log": [],
+  "coverage": {"duplicates": [], "missing": [], "extra": [], "empty": [], "original_mismatch": [], "out_of_order": false, "translated_count": 2}
+}
