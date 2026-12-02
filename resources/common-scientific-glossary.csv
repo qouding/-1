@@ -1,0 +1,166 @@
+term_en,term_zh,category,notes
+abstract,摘要,论文结构,论文结构术语
+introduction,引言,论文结构,
+method,方法,论文结构,
+methodology,方法论,论文结构,
+results,结果,论文结构,
+discussion,讨论,论文结构,
+conclusion,结论,论文结构,
+acknowledgments,致谢,论文结构,
+references,参考文献,论文结构,
+supplementary material,补充材料,论文结构,
+algorithm,算法,方法/模型,
+neural network,神经网络,方法/模型,
+deep learning,深度学习,方法/模型,
+machine learning,机器学习,方法/模型,
+convolutional neural network,卷积神经网络,方法/模型,简称 CNN
+recurrent neural network,循环神经网络,方法/模型,简称 RNN
+transformer,Transformer,方法/模型,保留原名
+attention mechanism,注意力机制,方法/模型,
+encoder,编码器,组件/部件,
+decoder,解码器,组件/部件,
+activation function,激活函数,组件/部件,
+loss function,损失函数,评价指标,
+accuracy,准确率,评价指标,
+precision,精确率,评价指标,
+recall,召回率,评价指标,
+F1 score,F1 值,评价指标,
+BLEU,BLEU,评价指标,机器翻译评价指标，保留原名
+RMSE,均方根误差,评价指标,Root Mean Square Error
+MSE,均方误差,评价指标,Mean Squared Error
+MAE,平均绝对误差,评价指标,Mean Absolute Error
+R-squared,R²,评价指标,决定系数，保留符号
+baseline,基线,评价指标,
+benchmark,基准,评价指标/数据集,
+state-of-the-art,最先进的,评价指标,常缩写为 SOTA
+dataset,数据集,数据集/基准,
+training set,训练集,数据集/基准,
+validation set,验证集,数据集/基准,
+test set,测试集,数据集/基准,
+gradient descent,梯度下降,方法/模型,
+backpropagation,反向传播,方法/模型,
+overfitting,过拟合,方法/模型,
+underfitting,欠拟合,方法/模型,
+regularization,正则化,方法/模型,
+batch normalization,批归一化,方法/模型,
+dropout,Dropout,方法/模型,保留原名
+learning rate,学习率,参数/超参数,
+epoch,Epoch,参数/超参数,保留原名
+batch size,批大小,参数/超参数,
+hyperparameter,超参数,参数/超参数,
+feature,特征,通用术语,
+feature extraction,特征提取,方法/模型,
+dimension reduction,降维,方法/模型,
+clustering,聚类,方法/模型,
+classification,分类,任务类型,
+regression,回归,任务类型,
+segmentation,分割,任务类型,
+detection,检测,任务类型,
+generation,生成,任务类型,
+translation,翻译,任务类型,
+summarization,摘要生成,任务类型,
+question answering,问答,任务类型,
+reinforcement learning,强化学习,方法/模型,
+transfer learning,迁移学习,方法/模型,
+few-shot learning,少样本学习,方法/模型,
+zero-shot learning,零样本学习,方法/模型,
+fine-tuning,微调,方法/模型,
+pre-training,预训练,方法/模型,
+self-supervised learning,自监督学习,方法/模型,
+semi-supervised learning,半监督学习,方法/模型,
+unsupervised learning,无监督学习,方法/模型,
+supervised learning,监督学习,方法/模型,
+graph neural network,图神经网络,方法/模型,简称 GNN
+graph convolutional network,图卷积网络,方法/模型,简称 GCN
+generative adversarial network,生成对抗网络,方法/模型,简称 GAN
+diffusion model,扩散模型,方法/模型,
+large language model,大语言模型,方法/模型,简称 LLM
+protein,蛋白质,物质/材料,
+molecule,分子,物质/材料,
+atom,原子,物质/材料,
+compound,化合物,物质/材料,
+catalyst,催化剂,物质/材料,
+nanomaterial,纳米材料,物质/材料,
+graphene,石墨烯,物质/材料,
+semiconductor,半导体,物质/材料,
+polymer,聚合物,物质/材料,
+activation energy,活化能,物理量/单位,
+thermal conductivity,热导率,物理量/单位,
+density,密度,物理量/单位,
+viscosity,黏度,物理量/单位,
+temperature,温度,物理量/单位,
+pressure,压强,物理量/单位,
+molar mass,摩尔质量,物理量/单位,
+kinetic energy,动能,物理量/单位,
+potential energy,势能,物理量/单位,
+enthalpy,焓,物理量/单位,
+entropy,熵,物理量/单位,
+Gibbs free energy,吉布斯自由能,物理量/单位,
+reaction rate,反应速率,物理量/单位,
+equilibrium constant,平衡常数,物理量/单位,
+mole,摩尔,物理量/单位,单位 mol
+joule,焦耳,物理量/单位,单位 J
+watt,瓦特,物理量/单位,单位 W
+pascal,帕斯卡,物理量/单位,单位 Pa
+kelvin,开尔文,物理量/单位,单位 K
+nanometer,纳米,物理量/单位,单位 nm
+micrometer,微米,物理量/单位,单位 μm
+millisecond,毫秒,物理量/单位,单位 ms
+microsecond,微秒,物理量/单位,单位 μs
+nanosecond,纳秒,物理量/单位,单位 ns
+computational cost,计算成本,评价指标,
+inference time,推理时间,评价指标,
+throughput,吞吐量,评价指标,
+latency,延迟,评价指标,
+parameter size,参数量,模型属性,
+model size,模型大小,模型属性,
+GPU,GPU,硬件,图形处理器，保留原名
+CPU,CPU,硬件,中央处理器，保留原名
+TPU,TPU,硬件,张量处理器，保留原名
+Nature,Nature,期刊,顶级期刊，保留原名
+Science,Science,期刊,顶级期刊，保留原名
+Cell,Cell,期刊,顶级期刊，保留原名
+PNAS,PNAS,期刊,美国国家科学院院刊，保留原名
+NeurIPS,NeurIPS,会议,神经信息处理系统大会，保留原名
+ICML,ICML,会议,国际机器学习会议，保留原名
+ICLR,ICLR,会议,学习表示国际会议，保留原名
+CVPR,CVPR,会议,计算机视觉与模式识别会议，保留原名
+ACL,ACL,会议,计算语言学协会年会，保留原名
+arXiv,arXiv,预印本平台,保留原名
+DOI,DOI,标识符,数字对象标识符，保留原名
+et al.,等人,引用格式,
+in vitro,体外,实验术语,
+in vivo,体内,实验术语,
+in silico,硅基/计算机模拟,实验术语,
+control group,对照组,实验术语,
+experimental group,实验组,实验术语,
+statistical significance,统计显著性,统计术语,
+p-value,p 值,统计术语,保留 p 符号
+confidence interval,置信区间,统计术语,
+standard deviation,标准差,统计术语,
+standard error,标准误,统计术语,
+coefficient,系数,通用术语,
+variable,变量,通用术语,
+parameter,参数,通用术语,
+hypothesis,假设,通用术语,
+empirical,实证的/经验的,通用术语,
+theoretical,理论的,通用术语,
+qualitative,定性的,通用术语,
+quantitative,定量的,通用术语,
+novel,新颖的,通用术语,科技论文常用
+significant,显著的,通用术语,注意统计意义与日常意义区别
+robust,鲁棒的/稳健的,通用术语,
+scalable,可扩展的,通用术语,
+end-to-end,端到端的,方法/模型,
+state-of-the-art,最先进的,评价指标,
+outperform,优于,评价指标,
+outperform,超过/优于,评价指标,
+comparable,相当的/可比的,评价指标,
+ablation study,消融实验,实验术语,
+ablation experiment,消融实验,实验术语,
+case study,案例研究,实验术语,
+cross-validation,交叉验证,实验术语,
+leave-one-out,留一法,实验术语,
+grid search,网格搜索,参数调优,
+random search,随机搜索,参数调优,
+Bayesian optimization,贝叶斯优化,参数调优,
