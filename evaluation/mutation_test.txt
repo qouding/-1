@@ -1,0 +1,11 @@
+== lit-translate 机械核验变异测试 ==
+[PASS] baseline: 正确译文应通过  (fail_count=0)
+[PASS] 漏段 (missing)  (fail_count=2)
+[PASS] 改数值 (number)  (fail_count=2)
+[PASS] 单位数量级 g→mg  (fail_count=1)
+[PASS] 丢引用 (citation)  (fail_count=1)
+[PASS] 改图号 (figure)  (fail_count=2)
+[PASS] 删单位 (kcal)  (fail_count=1)
+[PASS] 空译文 (empty)  (fail_count=2)
+结论： 基线通过、全部注入错误均被检出
+说明：朴素翻译流程不具备上述逐项校验；本测试证明核验层能抓住这些错误。
